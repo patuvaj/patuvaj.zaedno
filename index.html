@@ -121,6 +121,11 @@
   footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
   footer a { color: var(--muted); }
+  .reels { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 20px; justify-content: center; margin-top: 18px; }
+  .reels figure { margin: 0; }
+  .reels video { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 18px; border: 1px solid var(--border); display: block; background: #0b3d33; }
+  .reels figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-top: 8px; }
+  @media (max-width: 520px) { .reels { grid-template-columns: minmax(0, 320px); } }
 </style>
 </head>
 <body>
@@ -206,6 +211,27 @@
           <h3>Пријави и блокирај</h3>
           <p>Во секое време. Пријавите ги прегледуваме во рок од 24 часа.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" style="padding-top: 0">
+    <div class="wrap">
+      <h2>Погледнете за 20 секунди</h2>
+      <p class="sub">Зошто телефонскиот број не треба да стои јавно во групи.</p>
+      <div class="reels">
+        <figure>
+          <video controls playsinline preload="none" poster="img/reel-grupi.webp" width="540" height="960" aria-label="Видео: број објавен во група">
+            <source src="video/grupi.mp4" type="video/mp4">
+          </video>
+          <figcaption>Број во група</figcaption>
+        </figure>
+        <figure>
+          <video controls playsinline preload="none" poster="img/reel-lazni-sms.webp" width="540" height="960" aria-label="Видео: лажни СМС пораки по објавен број">
+            <source src="video/lazni-sms.mp4" type="video/mp4">
+          </video>
+          <figcaption>Лажни пораки</figcaption>
+        </figure>
       </div>
     </div>
   </section>
